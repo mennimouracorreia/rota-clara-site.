@@ -1,95 +1,431 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Aprenda a organizar seus ganhos, despesas e resultado por hora trabalhando com aplicativos. E-book Seu Dinheiro na Rota + planilha bônus.">
-  <meta name="theme-color" content="#101b18">
-  <title>Seu Dinheiro na Rota | Rota Clara</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101c25">
+  <title>Rota Clara | Seu Dinheiro na Rota</title>
+  <meta name="description" content="Aprenda a organizar seus ganhos, controlar despesas e entender quanto realmente sobra trabalhando com aplicativos.">
   <style>
-    :root{--bg:#101b18;--panel:#182722;--panel2:#20342c;--ink:#f4f3e9;--muted:#b8c5bb;--lime:#c5ed75;--lime2:#a7d957;--line:rgba(244,243,233,.12);--orange:#f4a261}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.6}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
-    header{padding:22px 0;border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-family:Manrope,sans-serif;font-weight:800;letter-spacing:.08em;font-size:18px}.brand span{color:var(--lime)}.nav small{color:var(--muted);font-size:12px}
-    .hero{padding:62px 0 58px;display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--lime);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}.dot{width:7px;height:7px;background:var(--lime);border-radius:50%}
-    h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.12;margin:0}h1{font-size:clamp(38px,6vw,66px);letter-spacing:-.045em;margin:18px 0}.highlight{color:var(--lime)}.lead{font-size:18px;color:var(--muted);max-width:570px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 16px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 22px;border-radius:9px;background:var(--lime);color:#152019;font-weight:800;min-height:52px}.btn:hover{background:var(--lime2)}.btn.secondary{background:transparent;color:var(--ink);border:1px solid var(--line)}.fine{font-size:12px;color:var(--muted)}
-    .photo-wrap{position:relative}.photo{width:100%;height:510px;object-fit:cover;object-position:center 35%;border-radius:18px;display:block;filter:saturate(.82)}.photo-note{position:absolute;bottom:16px;left:16px;background:rgba(16,27,24,.9);padding:10px 13px;border:1px solid var(--line);border-radius:8px;font-size:11px;color:var(--muted)}
-    .proof{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:4px 0 64px}.proof div{background:var(--panel);border:1px solid var(--line);padding:18px;border-radius:12px}.proof strong{display:block;color:var(--lime);font-family:Manrope;font-size:16px}.proof span{font-size:13px;color:var(--muted)}
-    section{padding:58px 0;border-top:1px solid var(--line)}.section-head{max-width:690px;margin-bottom:28px}.section-head h2{font-size:clamp(28px,4vw,42px);margin:12px 0}.section-head p{color:var(--muted);font-size:16px}
-    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:23px}.num{color:var(--lime);font-family:Manrope;font-size:13px;font-weight:800}.card h3{font-size:19px;margin:12px 0 8px}.card p{color:var(--muted);font-size:14px;margin:0}
-    .split{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}.list{list-style:none;padding:0;margin:22px 0}.list li{padding:12px 0;border-bottom:1px solid var(--line);color:var(--muted)}.list li:before{content:"✓";color:var(--lime);font-weight:800;margin-right:12px}
-    .bonus{background:var(--panel2);border:1px solid rgba(197,237,117,.25);padding:28px;border-radius:16px}.bonus h3{font-size:24px;margin:10px 0}.bonus p{color:var(--muted)}
-    .offer{background:linear-gradient(145deg,#20372d,#17251f);border:1px solid rgba(197,237,117,.28);border-radius:20px;padding:34px;display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center}.price{font-family:Manrope;font-size:44px;font-weight:800;color:var(--lime);letter-spacing:-.04em}.price small{font-size:14px;color:var(--muted);font-weight:500;letter-spacing:0}.offer ul{padding-left:19px;color:var(--muted)}.offer .btn{width:100%;margin-top:10px}
-    details{border-bottom:1px solid var(--line);padding:17px 0}summary{cursor:pointer;font-weight:700}details p{color:var(--muted);margin-bottom:0}
-    footer{padding:30px 0 42px;color:var(--muted);font-size:12px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-    @media(max-width:760px){.hero{grid-template-columns:1fr;padding:42px 0 36px;gap:25px}.photo{height:360px}.proof{margin-bottom:38px}.cards{grid-template-columns:1fr}.split,.offer{grid-template-columns:1fr}.offer{padding:25px}.nav small{max-width:135px;text-align:right}.wrap{width:min(100% - 32px,600px)}section{padding:44px 0}}
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #101c25;
+      color: #f5f7f6;
+      line-height: 1.6;
+    }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    header {
+      padding: 22px 0;
+      border-bottom: 1px solid #263640;
+    }
+
+    .logo {
+      color: #b7f34a;
+      font-size: 25px;
+      font-weight: 900;
+      letter-spacing: 1px;
+    }
+
+    .hero {
+      padding: 85px 0 75px;
+      text-align: center;
+    }
+
+    .tag {
+      display: inline-block;
+      color: #b7f34a;
+      border: 1px solid #526b36;
+      border-radius: 30px;
+      padding: 7px 16px;
+      font-size: 13px;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-size: clamp(36px, 7vw, 62px);
+      line-height: 1.12;
+      max-width: 850px;
+      margin: 0 auto 22px;
+    }
+
+    h1 span {
+      color: #b7f34a;
+    }
+
+    .hero p {
+      color: #bdc9ce;
+      max-width: 680px;
+      margin: 0 auto 30px;
+      font-size: 18px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #b7f34a;
+      color: #142019;
+      text-decoration: none;
+      font-weight: 900;
+      padding: 17px 30px;
+      border-radius: 10px;
+      transition: .2s;
+      font-size: 16px;
+    }
+
+    .btn:hover {
+      background: #d0ff79;
+      transform: translateY(-2px);
+    }
+
+    .small-note {
+      color: #91a1a8;
+      font-size: 13px;
+      margin-top: 14px;
+    }
+
+    section {
+      padding: 65px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .section-subtitle {
+      color: #aebdc3;
+      text-align: center;
+      max-width: 650px;
+      margin: 0 auto 38px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .item {
+      background: #192832;
+      border: 1px solid #2b3d47;
+      padding: 25px;
+      border-radius: 14px;
+    }
+
+    .item .symbol {
+      color: #b7f34a;
+      font-size: 25px;
+      margin-bottom: 12px;
+    }
+
+    .item h3 {
+      margin-bottom: 9px;
+      font-size: 18px;
+    }
+
+    .item p {
+      color: #b2c0c5;
+      font-size: 14px;
+    }
+
+    .bonus {
+      background: #192832;
+      border: 1px solid #526b36;
+      border-radius: 16px;
+      padding: 35px;
+      text-align: center;
+    }
+
+    .bonus h2 {
+      color: #b7f34a;
+      margin-bottom: 12px;
+    }
+
+    .bonus p {
+      color: #bdc9ce;
+      max-width: 650px;
+      margin: auto;
+    }
+
+    .offer {
+      text-align: center;
+      background: #192832;
+      border: 1px solid #526b36;
+      border-radius: 18px;
+      padding: 42px 20px;
+      max-width: 650px;
+      margin: auto;
+    }
+
+    .offer h2 {
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      font-size: 46px;
+      font-weight: 900;
+      color: #b7f34a;
+      margin: 18px 0 4px;
+    }
+
+    .price small {
+      display: block;
+      font-size: 14px;
+      color: #bdc9ce;
+      font-weight: normal;
+    }
+
+    .offer .btn {
+      margin-top: 24px;
+      width: min(100%, 360px);
+    }
+
+    .faq {
+      max-width: 750px;
+      margin: auto;
+    }
+
+    .faq-item {
+      padding: 20px 0;
+      border-bottom: 1px solid #2b3d47;
+    }
+
+    .faq-item h3 {
+      font-size: 17px;
+      margin-bottom: 7px;
+    }
+
+    .faq-item p {
+      color: #b2c0c5;
+      font-size: 15px;
+    }
+
+    footer {
+      border-top: 1px solid #263640;
+      padding: 30px 0;
+      text-align: center;
+      color: #91a1a8;
+      font-size: 13px;
+    }
+
+    footer strong {
+      color: #b7f34a;
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 60px 0;
+      }
+
+      section {
+        padding: 48px 0;
+      }
+
+      .section-title {
+        font-size: 27px;
+      }
+
+      .bonus {
+        padding: 26px 20px;
+      }
+    }
   </style>
 </head>
+
 <body>
-<header><div class="wrap nav"><div class="brand">ROTA <span>CLARA</span></div><small>Conhecimento que move.</small></div></header>
-<main>
-  <div class="wrap">
-    <section class="hero" style="border:0">
-      <div>
-        <div class="eyebrow"><i class="dot"></i> Para quem vive de aplicativo</div>
-        <h1>Você sabe quanto realmente <span class="highlight">fica no seu bolso?</span></h1>
-        <p class="lead">Um guia direto para organizar seus ganhos, enxergar seus custos e entender quanto seu trabalho rende de verdade — sem complicação.</p>
-        <div class="actions"><a class="btn" href="#oferta">QUERO ORGANIZAR MEU DINHEIRO</a><a class="btn secondary" href="#conteudo">VER O QUE VOU RECEBER</a></div>
-        <p class="fine">Material digital • Acesso após a confirmação do pagamento pela Kiwify</p>
-      </div>
-      <div class="photo-wrap">
-        <img class="photo" src="https://images.pexels.com/photos/6867959/pexels-photo-6867959.jpeg?cs=srgb&dl=pexels-kindelmedia-6867959.jpg&fm=jpg" alt="Entregador ao lado de sua motocicleta, segurando um pacote">
-        <div class="photo-note">Imagem ilustrativa: Kindel Media / Pexels</div>
+
+  <header>
+    <div class="container">
+      <div class="logo">ROTA CLARA.</div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container">
+        <div class="tag">PARA QUEM TRABALHA COM APLICATIVOS</div>
+
+        <h1>
+          Você sabe quanto realmente
+          <span>sobra no seu bolso?</span>
+        </h1>
+
+        <p>
+          Trabalhar muito não significa necessariamente ganhar bem.
+          Aprenda a organizar seus recebimentos, controlar despesas
+          e enxergar melhor o resultado do seu trabalho.
+        </p>
+
+        <a class="btn" href="https://pay.kiwify.com.br/nuglckj">
+          QUERO MEU MATERIAL
+        </a>
+
+        <div class="small-note">
+          Material digital • Pagamento único • R$ 29,90
+        </div>
       </div>
     </section>
-    <div class="proof">
-      <div><strong>Na prática</strong><span>Exemplos simples do dia a dia</span></div>
-      <div><strong>Sem promessas</strong><span>Clareza sobre ganhos e despesas</span></div>
-      <div><strong>Feito para a rotina</strong><span>Controle que cabe no celular</span></div>
+
+    <section>
+      <div class="container">
+        <h2 class="section-title">Sua rotina merece mais controle.</h2>
+
+        <p class="section-subtitle">
+          Um guia prático para transformar números soltos
+          em informações que ajudam nas suas decisões.
+        </p>
+
+        <div class="grid">
+
+          <div class="item">
+            <div class="symbol">↗</div>
+            <h3>Entenda seus ganhos</h3>
+            <p>
+              Diferencie faturamento de resultado e descubra
+              quanto sobra depois das despesas.
+            </p>
+          </div>
+
+          <div class="item">
+            <div class="symbol">◈</div>
+            <h3>Controle seus custos</h3>
+            <p>
+              Organize combustível, alimentação, manutenção,
+              pneus e outros gastos da rotina.
+            </p>
+          </div>
+
+          <div class="item">
+            <div class="symbol">◷</div>
+            <h3>Calcule seu resultado por hora</h3>
+            <p>
+              Tenha uma visão mais clara da relação entre
+              tempo trabalhado, recebimentos e despesas.
+            </p>
+          </div>
+
+          <div class="item">
+            <div class="symbol">✓</div>
+            <h3>Organize seu dinheiro</h3>
+            <p>
+              Crie uma rotina para separar valores da operação,
+              manutenção, contas e reserva.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="bonus">
+          <h2>E tem bônus!</h2>
+          <p>
+            Junto com o guia, você recebe uma planilha de controle
+            financeiro para registrar seus ganhos, despesas e
+            acompanhar seus resultados.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="comprar">
+      <div class="container">
+        <div class="offer">
+          <div class="tag">ACESSO DIGITAL</div>
+
+          <h2>Seu Dinheiro na Rota</h2>
+
+          <p>
+            Um guia para ajudar você a cuidar melhor
+            do dinheiro que conquista trabalhando.
+          </p>
+
+          <div class="price">
+            R$ 29,90
+            <small>Pagamento único</small>
+          </div>
+
+          <a class="btn" href="https://pay.kiwify.com.br/nuglckj">
+            QUERO MEU MATERIAL
+          </a>
+
+          <div class="small-note">
+            Pagamento processado pela Kiwify.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2 class="section-title">Perguntas frequentes</h2>
+
+        <div class="faq">
+
+          <div class="faq-item">
+            <h3>Para quem é esse material?</h3>
+            <p>
+              Para entregadores e trabalhadores que recebem
+              por aplicativos e querem organizar melhor suas finanças.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>Como recebo o material?</h3>
+            <p>
+              O acesso é digital e segue as instruções de entrega
+              apresentadas após a confirmação do pagamento.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>Preciso ter experiência com planilhas?</h3>
+            <p>
+              Não. O material foi pensado para ajudar você
+              a começar com registros simples.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>O guia garante que vou ganhar mais dinheiro?</h3>
+            <p>
+              Não. Ele oferece ferramentas de organização e controle.
+              Os resultados dependem da sua rotina e das suas decisões.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <strong>ROTA CLARA</strong> — Conhecimento que move.
+      <p>© 2026 ROTA CLARA. Todos os direitos reservados.</p>
     </div>
-  </div>
+  </footer>
 
-  <section id="conteudo"><div class="wrap">
-    <div class="section-head"><div class="eyebrow">O guia</div><h2>Trabalhar muito não basta. É preciso entender os números.</h2><p>Quando a gente olha só para o valor que entrou, combustível, manutenção e outros gastos podem passar despercebidos. O guia ajuda você a colocar tudo no papel.</p></div>
-    <div class="cards">
-      <article class="card"><div class="num">01 / GANHOS</div><h3>Saiba o que entrou</h3><p>Registre seus recebimentos e diferencie faturamento de dinheiro que realmente sobrou.</p></article>
-      <article class="card"><div class="num">02 / DESPESAS</div><h3>Enxergue seus custos</h3><p>Acompanhe combustível, alimentação, manutenção e outros gastos ligados ao trabalho.</p></article>
-      <article class="card"><div class="num">03 / RESULTADO</div><h3>Calcule seu resultado por hora</h3><p>Compare o tempo trabalhado com o resultado depois das despesas.</p></article>
-    </div>
-  </div></section>
-
-  <section><div class="wrap split">
-    <div><div class="eyebrow">O que você recebe</div><h2 style="font-size:clamp(28px,4vw,42px);margin:12px 0">Um material simples para começar a ter controle.</h2><ul class="list"><li>E-book em PDF: Seu Dinheiro na Rota</li><li>Planilha bônus para registrar ganhos e despesas</li><li>Modelo de acompanhamento diário</li><li>Orientações para criar metas e separar reservas</li></ul></div>
-    <div class="bonus"><div class="eyebrow">Bônus incluído</div><h3>Planilha de controle financeiro</h3><p>Organize os registros do dia, acompanhe despesas e visualize o resultado. Você preenche os dados; a planilha faz os cálculos.</p><div style="font-size:34px;margin-top:18px">📊</div></div>
-  </div></section>
-
-  <section id="oferta"><div class="wrap">
-    <div class="offer">
-      <div><div class="eyebrow">Comece hoje</div><h2 style="font-size:clamp(27px,4vw,39px);margin:12px 0">Seu Dinheiro na Rota</h2><p style="color:var(--muted)">Guia prático para organizar seus ganhos trabalhando com aplicativos.</p><ul><li>E-book digital em PDF</li><li>Planilha bônus de controle financeiro</li><li>Modelo de acompanhamento diário</li></ul></div>
-      <div><div class="price">R$ 29,90 <small> pagamento único</small></div><a href="https://pay.kiwify.com.br/nuglckj" class="btn" id="buy">QUERO MEU MATERIAL</a><p class="fine">Pagamento processado pela Kiwify. O acesso é liberado conforme a configuração de entrega do produto.</p></div>
-    </div>
-  </div></section>
-
-  <section><div class="wrap">
-    <div class="section-head"><div class="eyebrow">Dúvidas frequentes</div><h2>Antes de começar</h2></div>
-    <details><summary>Preciso trabalhar com uma plataforma específica?</summary><p>Não. O material foi pensado para quem trabalha com aplicativos de entrega ou outras atividades por demanda.</p></details>
-    <details><summary>O e-book promete aumentar meus ganhos?</summary><p>Não. Ele oferece ferramentas de organização e acompanhamento. Seus resultados dependem da sua rotina, dos custos e das oportunidades de trabalho.</p></details>
-    <details><summary>Como recebo o material?</summary><p>Após a confirmação do pagamento, a Kiwify libera o acesso conforme a modalidade de entrega configurada no produto.</p></details>
-    <details><summary>Preciso entender de planilhas?</summary><p>Não. A proposta é preencher os dados do seu dia e usar os cálculos automáticos para acompanhar seu resultado.</p></details>
-  </div></section>
-</main>
-<footer><div class="wrap footer-row"><div><strong>ROTA CLARA</strong><br>Conhecimento que move.</div><div>Material educativo. Não constitui promessa de renda ou resultado financeiro.<br>© 2026 Rota Clara.</div></div></footer>
-<script>
-  // Antes de publicar, substitua o endereço de exemplo pelo link real do checkout Kiwify.
-  document.getElementById('buy').addEventListener('click', function(e){
-    if(this.getAttribute('href').includes('COLE_AQUI')){
-      e.preventDefault();
-      alert('O checkout ainda está sendo configurado. Volte em breve!');
-    }
-  });
-</script>
 </body>
 </html>
