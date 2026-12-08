@@ -1,0 +1,20 @@
+ROTA CLARA — página de vendas
+
+ARQUIVOS
+- index.html: página completa, responsiva e pronta para GitHub Pages.
+
+ANTES DE PUBLICAR
+1. Abra index.html e procure por COLE_AQUI_SEU_LINK_DE_CHECKOUT_KIWIFY.
+2. Substitua pelo link real do checkout do produto na Kiwify.
+3. A imagem atual é uma foto ilustrativa gratuita do Pexels (Kindel Media). Se preferir usar uma foto própria/autorizada, substitua o endereço do atributo src da imagem.
+
+PUBLICAR NO GITHUB PAGES
+1. Crie um repositório público chamado rota-clara-site.
+2. Envie o arquivo index.html para a raiz do repositório.
+3. No repositório, abra Settings > Pages.
+4. Em Build and deployment, escolha Deploy from a branch.
+5. Selecione a branch main e a pasta /(root), depois Save.
+6. Aguarde o GitHub gerar o endereço do site.
+
+IMPORTANTE
+O botão de compra fica bloqueado até o link verdadeiro da Kiwify ser inserido. Não divulgue a página como pronta para venda antes de testar o botão e confirmar a entrega automática do produto.
