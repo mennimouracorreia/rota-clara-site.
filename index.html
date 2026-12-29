@@ -1,12 +1,11 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#101c25">
-  <title>Rota Clara | Seu Dinheiro na Rota</title>
-  <meta name="description" content="Aprenda a organizar seus ganhos, controlar despesas e entender quanto realmente sobra trabalhando com aplicativos.">
+  <title>Rota Clara | Custo por km para motoboys e entregadores</title>
+  <meta name="description" content="Para motoboys e entregadores de aplicativo: calcule o custo por km, controle cada jornada e organize o dinheiro depois de gasolina, manutenção e despesas.">
   <style>
     * {
       margin: 0;
@@ -61,41 +60,41 @@
       font-size: clamp(36px, 7vw, 62px);
       line-height: 1.12;
       max-width: 850px;
-      margin: 0 auto 22px;
+      margin: auto;
     }
 
     h1 span {
       color: #b7f34a;
     }
 
-    .hero p {
+    .subtitle {
+      max-width: 720px;
+      margin: 25px auto 35px;
       color: #bdc9ce;
-      max-width: 680px;
-      margin: 0 auto 30px;
-      font-size: 18px;
+      font-size: 19px;
     }
 
-    .btn {
+    .button {
       display: inline-block;
       background: #b7f34a;
-      color: #142019;
+      color: #142009;
       text-decoration: none;
       font-weight: 900;
-      padding: 17px 30px;
+      padding: 17px 32px;
       border-radius: 10px;
-      transition: .2s;
-      font-size: 16px;
+      font-size: 17px;
+      transition: 0.2s;
     }
 
-    .btn:hover {
-      background: #d0ff79;
+    .button:hover {
       transform: translateY(-2px);
+      filter: brightness(1.05);
     }
 
-    .small-note {
-      color: #91a1a8;
-      font-size: 13px;
-      margin-top: 14px;
+    .info {
+      margin-top: 15px;
+      color: #9eb0b8;
+      font-size: 14px;
     }
 
     section {
@@ -104,28 +103,29 @@
 
     .section-title {
       text-align: center;
-      font-size: 32px;
-      margin-bottom: 15px;
+      font-size: clamp(28px, 5vw, 40px);
+      margin-bottom: 18px;
     }
 
-    .section-subtitle {
-      color: #aebdc3;
+    .section-text {
+      max-width: 760px;
       text-align: center;
-      max-width: 650px;
-      margin: 0 auto 38px;
+      margin: auto;
+      color: #bdc9ce;
     }
 
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 18px;
+      margin-top: 40px;
     }
 
     .item {
       background: #192832;
-      border: 1px solid #2b3d47;
-      padding: 25px;
+      border: 1px solid #2b3e4b;
       border-radius: 14px;
+      padding: 26px;
     }
 
     .item .symbol {
@@ -192,41 +192,41 @@
       font-weight: normal;
     }
 
-    .offer .btn {
-      margin-top: 24px;
-      width: min(100%, 360px);
+    .offer p {
+      color: #bdc9ce;
+      margin-bottom: 25px;
     }
 
     .faq {
-      max-width: 750px;
+      max-width: 760px;
       margin: auto;
     }
 
-    .faq-item {
-      padding: 20px 0;
-      border-bottom: 1px solid #2b3d47;
+    details {
+      background: #192832;
+      border: 1px solid #2b3e4b;
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 12px;
     }
 
-    .faq-item h3 {
-      font-size: 17px;
-      margin-bottom: 7px;
+    summary {
+      cursor: pointer;
+      font-weight: bold;
     }
 
-    .faq-item p {
-      color: #b2c0c5;
-      font-size: 15px;
+    details p {
+      color: #bdc9ce;
+      margin-top: 10px;
+      font-size: 14px;
     }
 
     footer {
       border-top: 1px solid #263640;
-      padding: 30px 0;
+      padding: 28px 0;
       text-align: center;
-      color: #91a1a8;
+      color: #81939d;
       font-size: 13px;
-    }
-
-    footer strong {
-      color: #b7f34a;
     }
 
     @media (max-width: 600px) {
@@ -234,196 +234,146 @@
         padding: 60px 0;
       }
 
-      section {
-        padding: 48px 0;
-      }
-
-      .section-title {
-        font-size: 27px;
-      }
-
-      .bonus {
-        padding: 26px 20px;
+      .button {
+        width: 100%;
       }
     }
   </style>
 </head>
-
 <body>
 
   <header>
     <div class="container">
-      <div class="logo">ROTA CLARA.</div>
+      <div class="logo">ROTA CLARA</div>
     </div>
   </header>
 
   <main>
+    <section class="hero container">
+      <div class="tag">PARA MOTOBOYS E ENTREGADORES DE APLICATIVO</div>
 
-    <section class="hero">
-      <div class="container">
-        <div class="tag">PARA QUEM TRABALHA COM APLICATIVOS</div>
+      <h1>Você sabe quanto <span>realmente sobra</span> no seu bolso?</h1>
 
-        <h1>
-          Você sabe quanto realmente
-          <span>sobra no seu bolso?</span>
-        </h1>
+      <p class="subtitle">
+        Descubra quanto sobra depois da gasolina, do óleo, dos pneus, do kit relação, dos freios e da manutenção — e organize o dinheiro de cada jornada.
+      </p>
+
+      <a class="button" href="https://pay.kiwify.com.br/nuglckj">
+        QUERO ORGANIZAR MEU DINHEIRO
+      </a>
+
+      <div class="info">
+        Material digital • Pagamento único • R$ 29,90
+      </div>
+    </section>
+
+    <section class="container">
+      <h2 class="section-title">Trabalhar muito não significa saber quanto sobrou</h2>
+
+      <p class="section-text">
+        O valor que aparece no aplicativo não é lucro. Gasolina, manutenção, desgaste da moto e despesas pessoais precisam entrar na conta para você entender o resultado real de cada jornada.
+      </p>
+
+      <div class="grid">
+        <article class="item">
+          <div class="symbol">01</div>
+          <h3>Calcule seu custo por km</h3>
+          <p>Gasolina, óleo, pneus, kit relação, freios e custos fixos.</p>
+        </article>
+
+        <article class="item">
+          <div class="symbol">02</div>
+          <h3>Veja o resultado por hora</h3>
+          <p>Compare tempo trabalhado, recebimentos e despesas.</p>
+        </article>
+
+        <article class="item">
+          <div class="symbol">03</div>
+          <h3>Controle cada jornada</h3>
+          <p>Registre ganhos, horas, entregas e gastos.</p>
+        </article>
+
+        <article class="item">
+          <div class="symbol">04</div>
+          <h3>Separe a reserva da moto</h3>
+          <p>Antecipe a manutenção sem misturar com o dinheiro das contas.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="bonus">
+        <h2>O que você recebe</h2>
+        <p>
+          Guia em PDF com 11 páginas, 8 capítulos, plano prático de 7 dias e bônus de fechamento diário. Planilha editável em XLSX com abas Controle diário (200 jornadas), Resumo, Custo por km e Como usar.
+        </p>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="bonus">
+        <h2>Exemplo ilustrativo</h2>
+        <p>
+          Com os valores de exemplo da planilha, o custo total fica em R$ 0,331 por km. Rodar 120 km custaria cerca de R$ 39,67, com R$ 13,10 de reserva para manutenção. Você ajusta gasolina, consumo e preços da sua moto. Os valores são editáveis e variam conforme a moto e os preços.
+        </p>
+      </div>
+    </section>
+
+    <section id="oferta" class="container">
+      <div class="offer">
+        <h2>Rota Clara</h2>
 
         <p>
-          Trabalhar muito não significa necessariamente ganhar bem.
-          Aprenda a organizar seus recebimentos, controlar despesas
-          e enxergar melhor o resultado do seu trabalho.
+          Um guia simples e uma planilha prática para motoboys e entregadores de aplicativo calcularem o custo por km e organizarem o dinheiro de cada jornada.
         </p>
 
-        <a class="btn" href="https://pay.kiwify.com.br/nuglckj">
-          QUERO MEU MATERIAL
+        <div class="price">
+          R$ 29,90
+          <small>pagamento único</small>
+        </div>
+
+        <p>Material digital • Pagamento único • R$ 29,90</p>
+
+        <a class="button" href="https://pay.kiwify.com.br/nuglckj">
+          QUERO ORGANIZAR MEU DINHEIRO
         </a>
 
-        <div class="small-note">
-          Material digital • Pagamento único • R$ 29,90
+        <div class="info">
+          Pagamento processado pela Kiwify.
         </div>
       </div>
     </section>
 
-    <section>
-      <div class="container">
-        <h2 class="section-title">Sua rotina merece mais controle.</h2>
+    <section class="container">
+      <h2 class="section-title">Perguntas frequentes</h2>
 
-        <p class="section-subtitle">
-          Um guia prático para transformar números soltos
-          em informações que ajudam nas suas decisões.
-        </p>
+      <div class="faq">
+        <details>
+          <summary>Para quem é o Rota Clara?</summary>
+          <p>Para motoboys e entregadores de aplicativo que querem saber quanto realmente sobra e organizar os custos da moto e de cada jornada.</p>
+        </details>
 
-        <div class="grid">
+        <details>
+          <summary>Como recebo o material?</summary>
+          <p>Você recebe acesso digital após a confirmação do pagamento, conforme as instruções da Kiwify.</p>
+        </details>
 
-          <div class="item">
-            <div class="symbol">↗</div>
-            <h3>Entenda seus ganhos</h3>
-            <p>
-              Diferencie faturamento de resultado e descubra
-              quanto sobra depois das despesas.
-            </p>
-          </div>
+        <details>
+          <summary>Preciso ter experiência com planilhas?</summary>
+          <p>Não. A planilha tem uma aba Como usar e os registros são simples.</p>
+        </details>
 
-          <div class="item">
-            <div class="symbol">◈</div>
-            <h3>Controle seus custos</h3>
-            <p>
-              Organize combustível, alimentação, manutenção,
-              pneus e outros gastos da rotina.
-            </p>
-          </div>
-
-          <div class="item">
-            <div class="symbol">◷</div>
-            <h3>Calcule seu resultado por hora</h3>
-            <p>
-              Tenha uma visão mais clara da relação entre
-              tempo trabalhado, recebimentos e despesas.
-            </p>
-          </div>
-
-          <div class="item">
-            <div class="symbol">✓</div>
-            <h3>Organize seu dinheiro</h3>
-            <p>
-              Crie uma rotina para separar valores da operação,
-              manutenção, contas e reserva.
-            </p>
-          </div>
-
-        </div>
+        <details>
+          <summary>O Rota Clara garante que vou ganhar mais?</summary>
+          <p>Não. É uma ferramenta de organização e controle; os resultados dependem da sua rotina e das suas decisões.</p>
+        </details>
       </div>
     </section>
-
-    <section>
-      <div class="container">
-        <div class="bonus">
-          <h2>E tem bônus!</h2>
-          <p>
-            Junto com o guia, você recebe uma planilha de controle
-            financeiro para registrar seus ganhos, despesas e
-            acompanhar seus resultados.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section id="comprar">
-      <div class="container">
-        <div class="offer">
-          <div class="tag">ACESSO DIGITAL</div>
-
-          <h2>Seu Dinheiro na Rota</h2>
-
-          <p>
-            Um guia para ajudar você a cuidar melhor
-            do dinheiro que conquista trabalhando.
-          </p>
-
-          <div class="price">
-            R$ 29,90
-            <small>Pagamento único</small>
-          </div>
-
-          <a class="btn" href="https://pay.kiwify.com.br/nuglckj">
-            QUERO MEU MATERIAL
-          </a>
-
-          <div class="small-note">
-            Pagamento processado pela Kiwify.
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="container">
-        <h2 class="section-title">Perguntas frequentes</h2>
-
-        <div class="faq">
-
-          <div class="faq-item">
-            <h3>Para quem é esse material?</h3>
-            <p>
-              Para entregadores e trabalhadores que recebem
-              por aplicativos e querem organizar melhor suas finanças.
-            </p>
-          </div>
-
-          <div class="faq-item">
-            <h3>Como recebo o material?</h3>
-            <p>
-              O acesso é digital e segue as instruções de entrega
-              apresentadas após a confirmação do pagamento.
-            </p>
-          </div>
-
-          <div class="faq-item">
-            <h3>Preciso ter experiência com planilhas?</h3>
-            <p>
-              Não. O material foi pensado para ajudar você
-              a começar com registros simples.
-            </p>
-          </div>
-
-          <div class="faq-item">
-            <h3>O guia garante que vou ganhar mais dinheiro?</h3>
-            <p>
-              Não. Ele oferece ferramentas de organização e controle.
-              Os resultados dependem da sua rotina e das suas decisões.
-            </p>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
   </main>
 
   <footer>
     <div class="container">
-      <strong>ROTA CLARA</strong> — Conhecimento que move.
-      <p>© 2026 ROTA CLARA. Todos os direitos reservados.</p>
+      Rota Clara — organize seus ganhos e entenda quanto realmente sobra.
     </div>
   </footer>
 
